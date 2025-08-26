@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pydantic
+langchain
+langchain-openai
+langchain-community
+mysql-connector-python
+SQLAlchemy
+python-dotenv
